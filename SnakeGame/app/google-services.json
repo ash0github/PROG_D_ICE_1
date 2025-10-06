@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "501789436641",
+    "project_id": "snakegame-4eed3",
+    "storage_bucket": "snakegame-4eed3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:501789436641:android:3097d1ce3c87bf0975a5a0",
+        "android_client_info": {
+          "package_name": "com.bread.ice_1_snakegame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ1diKhy6M5YHQteTQJItYvqMlj5K0LR4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
